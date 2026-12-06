@@ -23,7 +23,7 @@ a4f726bcf8cc3f7d9ffa4dab99e005535a8e8b60dced1e5d94578d2e05afa96e  xsd/common/UBL
 
 RESULTADOS XSD Y DATOS DE CONTROL
 
-RUC_OMITIDO-01-F001-00000001 (4).xml
+10071037199-01-F001-00000001 (4).xml
 8870 bytes; BOM EF BB BF; SHA256 2018fc5b1dc9af12c2dc1a6384d413b5b017d62d10ecfbae4e718dd542b0350f
 XSD normativo OASIS: True; XML bien formado; UTF-8 estricto: válido
 Raíz: {urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice
@@ -37,7 +37,7 @@ DocumentCurrencyCode: PEN
 Descripción: [ALN01] Lámpara LED inteligente ALN01
 Totales: 25.00 + IGV 4.50 = 29.50; cálculo correcto
 
-RUC_OMITIDO-03-B001-00000001 (2).xml
+10071037199-03-B001-00000001 (2).xml
 8861 bytes; BOM EF BB BF; SHA256 0e128e4f0000a8ba25d3669295f89062d55a703443247f01ae80ba4edd531a0c
 XSD normativo OASIS: True; XML bien formado; UTF-8 estricto: válido
 Raíz: {urn:oasis:names:specification:ubl:schema:xsd:Invoice-2}Invoice
@@ -53,19 +53,19 @@ Totales: 20.00 + IGV 3.60 = 23.60; cálculo correcto
 
 VERIFICACIÓN CRIPTOGRÁFICA JSR 105 (JAVA)
 Certificado autofirmado: sólo académico, no acreditación de cadena de confianza oficial.
-RUC_OMITIDO-01-F001-00000001 (4).xml core=true signature=true algorithm=http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
+10071037199-01-F001-00000001 (4).xml core=true signature=true algorithm=http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
 digest=true stored=mpDlsAExKeQtaIblPGiTpaBscvLuZkillhvoqavFeGs= calculated=mpDlsAExKeQtaIblPGiTpaBscvLuZkillhvoqavFeGs=
-certificate_self_signed=true valid_on_test_date=true subject=CN=Demo Parcial 3, SERIALNUMBER=RUC_OMITIDO, OU=Prueba academica local - sin validez ante SUNAT, O=AUTOFIRMADO LABORATORIO - NO OFICIAL, C=PE
-RUC_OMITIDO-03-B001-00000001 (2).xml core=true signature=true algorithm=http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
+certificate_self_signed=true valid_on_test_date=true subject=CN=Demo Parcial 3, SERIALNUMBER=10071037199, OU=Prueba academica local - sin validez ante SUNAT, O=AUTOFIRMADO LABORATORIO - NO OFICIAL, C=PE
+10071037199-03-B001-00000001 (2).xml core=true signature=true algorithm=http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
 digest=true stored=RP1lozzSQPPhnqmNoUuuRI+AMs7uUlMisUCERwJ4lmE= calculated=RP1lozzSQPPhnqmNoUuuRI+AMs7uUlMisUCERwJ4lmE=
-certificate_self_signed=true valid_on_test_date=true subject=CN=Demo Parcial 3, SERIALNUMBER=RUC_OMITIDO, OU=Prueba academica local - sin validez ante SUNAT, O=AUTOFIRMADO LABORATORIO - NO OFICIAL, C=PE
+certificate_self_signed=true valid_on_test_date=true subject=CN=Demo Parcial 3, SERIALNUMBER=10071037199, OU=Prueba academica local - sin validez ante SUNAT, O=AUTOFIRMADO LABORATORIO - NO OFICIAL, C=PE
 
 CONTROLES NEGATIVOS (COPIAS TEMPORALES, NO ORIGINALES)
 XSD sin ID: rechazado. <string>:31:0:ERROR:SCHEMASV:SCHEMAV_ELEMENT_CONTENT: Element '{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}IssueDate': This element is not expected. Expected is one of ( {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ProfileID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ProfileExecutionID, {urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID ).
 Cambio de Lámpara a Lampara en copia firmada: rechazado.
 p4_tampered.xml core=false signature=true algorithm=http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
 digest=false stored=mpDlsAExKeQtaIblPGiTpaBscvLuZkillhvoqavFeGs= calculated=EaW3IyFR8eiuSXlf0Rq7HYaapUtygbhADOgU1M5SvSk=
-certificate_self_signed=true valid_on_test_date=true subject=CN=Demo Parcial 3, SERIALNUMBER=RUC_OMITIDO, OU=Prueba academica local - sin validez ante SUNAT, O=AUTOFIRMADO LABORATORIO - NO OFICIAL, C=PE
+certificate_self_signed=true valid_on_test_date=true subject=CN=Demo Parcial 3, SERIALNUMBER=10071037199, OU=Prueba academica local - sin validez ante SUNAT, O=AUTOFIRMADO LABORATORIO - NO OFICIAL, C=PE
 
 CONCLUSIÓN
 Los dos comprobantes finales cumplen el XSD normativo UBL 2.1 de OASIS; firma RSA-SHA256 y digest verificados de forma independiente. Coinciden con la evidencia de aceptación del probador DEMO de NubeFact. No se verificó XSD específico SUNAT ni cadena de confianza de producción; no hubo envío directo ni CDR oficial.

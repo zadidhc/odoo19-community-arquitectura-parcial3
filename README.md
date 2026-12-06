@@ -27,7 +27,7 @@ El proyecto integra un **addon de facturación electrónica peruana (`pe_edi_sun
 | [Scripts ejecutados](parcial4/scripts/ejecutados) · [Versiones históricas](parcial4/scripts/historico) | Automatización y alternativas de implementación. |
 | [Suite de pruebas](parcial4/pruebas/README.md) · [Código Python](parcial4/pruebas/test_pe_edi_sunat.py) · [Resultado JSON](parcial4/evidencias/pruebas_unitarias/17_Resultado_Pruebas_Unitarias.json) | Pruebas unitarias y alcance. |
 | [Casos y limitaciones](parcial4/CASOS_Y_LIMITACIONES.md) · [Resultados por comprobante](parcial4/RESULTADOS_COMPROBANTES.csv) | Ejemplos de negocio y resultados. |
-| [Evidencias seleccionadas](parcial4/evidencias/README.md) · [Capturas DEMO](parcial4/evidencias/04_Capturas_DEMO) · [PDF anonimizados](parcial4/evidencias/03_PDF_copias_anonimizadas) | Evidencias visuales y copias de revisión. |
+| [Evidencias seleccionadas](parcial4/evidencias/README.md) · [Capturas DEMO](parcial4/evidencias/04_Capturas_DEMO) · [PDF originales de laboratorio](parcial4/evidencias/03_PDF_copias_anonimizadas) | Evidencias visuales y copias de revisión. |
 | [Auditoría](parcial4/RESUMEN_AUDITORIA.json) · [Índice de integridad](parcial4/INDICE_SHA256.csv) | Resultados técnicos y huellas de los archivos de `parcial4/`, excluido el índice. |
 | [Control de publicación](parcial4/CONTROL_DE_PUBLICACION.md) | Licencia, anonimización y exclusiones. |
 
@@ -218,7 +218,7 @@ La rama [`main`](https://github.com/zadidhc/odoo19-community-arquitectura-parcia
 
 ## Alcance de la publicación
 
-**Contiene:** documentación, scripts propios, suite de pruebas, resultados y copias de revisión de las evidencias (capturas y PDF con identificadores y QR enmascarados). Los XML publicados conservan los elementos funcionales, pero **sin firma ni certificado**, por lo que no sirven para validación criptográfica ni para reenvío. El [índice de originales y copias](parcial4/evidencias/INDICE_XML_ORIGINALES_Y_COPIAS.csv) documenta sus huellas por separado; las copias anonimizadas no son idénticas a los originales conservados en privado.
+**Contiene:** documentación, scripts propios, suite de pruebas, resultados y copias de revisión de las evidencias (capturas y PDF con identificaciones tributarias y QR originales de laboratorio; se protegen los correos personales). Los XML publicados conservan los elementos funcionales, pero **sin firma ni certificado**, por lo que no sirven para validación criptográfica ni para reenvío. El [índice de originales y copias](parcial4/evidencias/INDICE_XML_ORIGINALES_Y_COPIAS.csv) documenta sus huellas por separado; las copias XML sin firma no son idénticas a sus originales firmados.
 
 **No contiene:** copias de base de datos o filestore, exportación privada de la migración, certificados `.pfx`, credenciales, `.env`, `compose` con secretos, ni el código fuente del addon.
 

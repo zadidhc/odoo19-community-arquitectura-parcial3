@@ -109,7 +109,7 @@ Sobre esa base se añadieron mejoras propias, documentadas en la cronología: bo
 | [Scripts ejecutados](scripts/ejecutados) · [Versiones históricas](scripts/historico) | Automatización propia y evolución técnica. |
 | [Pruebas unitarias](pruebas/README.md) · [Código Python](pruebas/test_pe_edi_sunat.py) · [Resultado JSON](evidencias/pruebas_unitarias/17_Resultado_Pruebas_Unitarias.json) | Suite, alcance y resultado de 48 casos. |
 | [Casos y limitaciones](CASOS_Y_LIMITACIONES.md) · [Resultados por comprobante](RESULTADOS_COMPROBANTES.csv) | Ejemplos de negocio y límites de la validación. |
-| [Evidencias](evidencias/README.md) · [Capturas DEMO](evidencias/04_Capturas_DEMO) · [PDF anonimizados](evidencias/03_PDF_copias_anonimizadas) | Registro visual y copias de revisión. |
+| [Evidencias](evidencias/README.md) · [Capturas DEMO](evidencias/04_Capturas_DEMO) · [PDF originales de laboratorio](evidencias/03_PDF_copias_anonimizadas) | Registro visual y copias de revisión. |
 | [Auditoría](RESUMEN_AUDITORIA.json) · [Índice de integridad](INDICE_SHA256.csv) | Resultados técnicos y huellas SHA-256 de los archivos de `parcial4/`, excepto el propio índice. |
 | [Control de publicación](CONTROL_DE_PUBLICACION.md) | Licencia, anonimización y exclusiones. |
 
@@ -160,7 +160,7 @@ La migración fue selectiva y por ORM: exportación de registros necesarios, ini
 
 ## Alcance de la publicación
 
-**Contiene:** documentación, scripts propios, suite de pruebas, resultados y copias de revisión de las evidencias (capturas y PDF con identificadores y QR enmascarados). Los XML publicados conservan los elementos funcionales, pero **sin firma ni certificado**, por lo que no sirven para validación criptográfica ni para reenvío. El [índice de originales y copias](evidencias/INDICE_XML_ORIGINALES_Y_COPIAS.csv) documenta sus huellas por separado; las copias anonimizadas no son idénticas a los originales conservados en privado.
+**Contiene:** documentación, scripts propios, suite de pruebas, resultados y copias de revisión de las evidencias (capturas y PDF con identificaciones tributarias y QR originales de laboratorio; se protegen los correos personales). Los XML publicados conservan los elementos funcionales, pero **sin firma ni certificado**, por lo que no sirven para validación criptográfica ni para reenvío. El [índice de originales y copias](evidencias/INDICE_XML_ORIGINALES_Y_COPIAS.csv) documenta sus huellas por separado; las copias XML sin firma no son idénticas a sus originales firmados.
 
 **No contiene:** copias de base de datos o filestore, exportación privada de la migración, certificados `.pfx`, credenciales, `.env`, `compose` con secretos, ni el código fuente del addon.
 
