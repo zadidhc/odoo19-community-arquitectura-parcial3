@@ -4,6 +4,8 @@
 
 El proyecto integra un **addon de facturación electrónica peruana (`pe_edi_sunat`)** al despliegue Docker de Odoo 19 Community construido en el [Parcial 3](https://github.com/zadidhc/odoo19-community-arquitectura-parcial3/tree/main), **sin modificar el núcleo de Odoo**. El addon, desarrollado originalmente para Odoo 18, se adaptó a Odoo 19, se instaló en una base limpia y se probó con ocho comprobantes: facturas, boletas, notas de crédito y notas de débito.
 
+**Addon de origen y contribución del equipo.** El módulo `pe_edi_sunat` procede del repositorio [Luis Salvador / Designweblp](https://github.com/luissalvador1987/l10n_pe_accounting_pro), desarrollado originalmente para Odoo 18. Se reconoce la autoría del complemento base; el aporte académico de este equipo se centra en su adaptación a Odoo 19, la integración con el despliegue anterior, la migración selectiva, los ajustes de presentación y numeración, la automatización y la validación. Los scripts publicados documentan y automatizan esas adaptaciones; no constituyen una distribución completa del addon.
+
 > **Alcance de la validación:** los XML UBL 2.1 se generaron y firmaron con un *certificado autofirmado de laboratorio* y un probador externo (NubeFact, modo SUNAT DEMO) respondió código 0 en los ocho. **No hubo envío real a SUNAT ni CDR oficial**, y las guías de remisión (GRE) quedaron fuera. Consulte los [resultados y límites de validación](#resultados-y-límites-de-validación).
 
 
@@ -29,6 +31,8 @@ Además: **48/48 pruebas unitarias** aprobadas, **152/152 controles de auditorí
 ---
 
 ## Arquitectura plugin
+
+![Diagrama de componentes del despliegue](documentacion/Diagrama_Arquitectura_Plugin_Odoo19.png)
 
 Odoo carga sus módulos desde una lista de rutas (`addons_path`). El núcleo de Odoo 19 vive dentro de la imagen Docker; el addon **no se mezcla con él**: se monta como volumen de solo lectura. Esta separación permite mantener el código del complemento independientemente de la imagen del núcleo; una actualización del módulo puede requerir una actualización de sus dependencias o de su registro en Odoo.
 
@@ -142,6 +146,10 @@ La numeración corresponde a la secuencia de trabajo del equipo y no a un proced
 
 ## Decisiones de arquitectura y migración
 
+El diagnóstico identificó un desacoplamiento entre la serie configurada y la secuencia histórica heredada: en `odoo_parcial3` apareció el número literal `F FFF-100012`. Una resecuenciación manual permitió diagnosticarlo, pero no resolvía la conveniencia de conservar una historia contable mezclada con las pruebas. En `odoo_parcial4_prueba`, la numeración automática de una base limpia permitió comprobar el comportamiento esperado. Se conservó el origen y se reconstruyó la información necesaria en una tercera base, `odoo_parcial4_final`.
+
+La migración fue selectiva y por ORM: exportación de registros necesarios, inicialización de una base nueva, creación de registros de destino y remapeo de identificadores y relaciones. No se importaron contraseñas ni certificados privados, ni se restauró la base anterior sobre la final. Los procedimientos y sus controles están en la [guía de migración](documentacion/Guia_Paso_a_Paso_Migracion_y_Validacion_Parcial4.md) y en los scripts 01–03.
+
 - **Se reutilizó el despliegue del Parcial 3** (mismo proyecto Compose, puertos y volúmenes).
 - **Tres bases independientes:** `odoo_parcial3` (origen, intacta), `odoo_parcial4_prueba` (laboratorio de diagnóstico) y `odoo_parcial4_final` (entrega). La tercera se creó después del diagnóstico de numeración, en el que se observó que la numeración histórica de P3 producía números como `F FFF-100012`, mientras una base limpia numeraba `F001-00000001` de forma automática.
 - **Migración selectiva por ORM, no restauración:** se reconstruyeron empresa, usuarios, productos y ventas remapeando identificadores; no se copió el historial contable anterior.
@@ -158,5 +166,5 @@ La numeración corresponde a la secuencia de trabajo del equipo y no a un proced
 
 ### Licencia del addon
 
-El código de `pe_edi_sunat` pertenece a su autor. Su manifiesto y avisos indican **licencia propietaria OPL-1**, mientras que una documentación del repositorio de origen menciona LGPL-3. Mientras no se aclare, **no se redistribuye su código**; se publican los procedimientos y scripts propios de adaptación, junto con los resultados; la reproducción requiere una copia autorizada del addon.
-Origen: <https://github.com/luissalvador1987/l10n_pe_accounting_pro>
+El complemento base `pe_edi_sunat` se atribuye a Luis Salvador / Designweblp. Su manifiesto y avisos indican **licencia propietaria OPL-1**, mientras que una documentación del repositorio de origen menciona LGPL-3. Mientras no se aclare, **no se redistribuye su código**; se publican los procedimientos y scripts propios de adaptación, junto con los resultados; la reproducción requiere una copia autorizada del addon.
+Repositorio de origen: [Luis Salvador / Designweblp](https://github.com/luissalvador1987/l10n_pe_accounting_pro).
