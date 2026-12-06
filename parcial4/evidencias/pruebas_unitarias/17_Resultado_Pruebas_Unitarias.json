@@ -1,0 +1,217 @@
+{
+  "suite": "17 - Pruebas unitarias del addon instalado",
+  "group": "all",
+  "utc": "2026-12-06T12:27:57.712850+00:00",
+  "expected": 48,
+  "executed": 48,
+  "passed": 48,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 0.63,
+  "success": true,
+  "source_unchanged": true,
+  "source_sha256": {
+    "tools/zip_helper.py": "ffecd179b34f62ab6fdc4d3355070066480d383157e86214d399080941c608bd",
+    "tools/numbers_to_words.py": "20f00d9b10fe6d3788079f2e238a54967c2ef600056cda82c3228c52fb0cf315",
+    "tools/cdr_parser.py": "4188d250c3c3e8ece7c303499b29b7a8e4cb7ace955ba38e5d95a3d05c832a79",
+    "tools/qr_helper.py": "b2e0dbd76e0f313263749d23815440d54d51db9beb1d096409507283d756cf91",
+    "tools/xml_signer.py": "86c3caf0a3a17ee49c5771176e2412d1a252d724312e91ad272a1a4fd89cbf64",
+    "models/account_move.py": "382e581e9dbeed2e2ae8cce4d6aa508bbfaf18b1c2ccddc150ffed448ace4e78"
+  },
+  "tests": [
+    {
+      "test": "__main__.ZipTests.test_names_six_series",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ZipTests.test_zip_extension",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ZipTests.test_zip_preserves_exact_bytes",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_credit_amount",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_debit_amounts",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_hundred_and_thousand",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_million",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_other_currencies",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_remaining_balance",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_rounding_to_cents",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_sale_amount",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.AmountTests.test_zero",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_accepted_zero",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_invalid_zip",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_malformed_xml",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_no_response",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_non_numeric_or_missing_code",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_observation_range_in_this_addon",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_observations_are_retained",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_rejected_boundary",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.CdrTests.test_zip_without_xml",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.QrTests.test_qr_empty_optional_fields",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.QrTests.test_qr_exact_fields",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.QrTests.test_qr_png_is_decodable_image",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SignatureTests.test_different_certificate_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SignatureTests.test_preexisting_signature_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SignatureTests.test_preserves_bom_and_unicode",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SignatureTests.test_signature_roundtrip",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SignatureTests.test_tampered_document_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SignatureTests.test_tampered_signature_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_duplicate_series_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_historic_series_preserved",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_malformed_configuration_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_no_mapping_uses_legacy_fallback",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_non_peruvian_company_uses_legacy_fallback",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_six_series",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.SeriesTests.test_wrong_origin_family_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_debit_2027_requires_catalog_review",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_empty_reason_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_other_company_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_receipt_catalog_filter",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_special_flows_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_unknown_reason_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_unposted_origin_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_valid_credit_total_and_item",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_valid_debit_increase",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_whitespace_sustento_rejected",
+      "status": "OK"
+    },
+    {
+      "test": "__main__.ReasonTests.test_wrong_origin_rejected",
+      "status": "OK"
+    }
+  ],
+  "scope": "Python unittest; helpers reales y métodos aislados con dobles; sin ORM, DB, red ni certificado real."
+}

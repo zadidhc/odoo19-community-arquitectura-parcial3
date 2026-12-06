@@ -1,0 +1,10 @@
+﻿comprobante,tipo,subtotal_PEN,IGV_PEN,total_PEN,origen,motivo,firma_XML,digest,prueba_externa_DEMO,estado_EDI_Odoo,observacion
+F001-00000001,01,25.00,4.50,29.50,,,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+B001-00000001,03,20.00,3.60,23.60,,,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+F001-00000002,01,45.00,8.10,53.10,,,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+B001-00000002,03,45.00,8.10,53.10,,,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+F001-00000003,07,20.00,3.60,23.60,F001-00000002,07,sin XML,no aplica,no probado,sin estado,registro contable historico sin XML
+FC01-00000001,07,25.00,4.50,29.50,F001-00000001,06,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+BC01-00000001,07,20.00,3.60,23.60,B001-00000002,07,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+FD01-00000001,08,5.00,0.90,5.90,F001-00000002,02,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo
+BD01-00000001,08,3.00,0.54,3.54,B001-00000001,02,correcta,correcto,0 (aceptado DEMO),to_send,sin envio oficial ni CDR en Odoo

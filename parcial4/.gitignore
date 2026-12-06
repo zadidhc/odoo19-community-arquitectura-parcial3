@@ -1,0 +1,17 @@
+# No incorporar archivos de ejecución ni secretos.
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.sql
+*.dump
+*.backup
+*.zip
+compose.yaml
+docker-compose.yml
+odoo.conf
+custom_addons/
+filestore/
+migracion_selectiva/

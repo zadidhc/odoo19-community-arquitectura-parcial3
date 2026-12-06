@@ -1,0 +1,59 @@
+{
+  "fecha_peru": "2026-12-06",
+  "ambiente": "laboratorio académico Beta",
+  "base_destino": "odoo_parcial4_final",
+  "auditoria": {
+    "documents_checked": 9,
+    "signed_xml_count": 8,
+    "passed_checks": 152,
+    "failed_checks": 0
+  },
+  "archivos_fuentes_montadas": 30,
+  "diferencias_fuentes": 0,
+  "inventario": {
+    "active_users": 3,
+    "products_ALN01_CNJ01": 2,
+    "sale_orders": 2
+  },
+  "eventos_generacion": 14,
+  "documentos_envio_oficial_verificado": 0,
+  "series": {
+    "01": [
+      "F001"
+    ],
+    "03": [
+      "B001"
+    ],
+    "07": [
+      "FC01",
+      "BC01"
+    ],
+    "08": [
+      "FD01",
+      "BD01"
+    ]
+  },
+  "respaldo": {
+    "resultado": "RESPALDO15A_OK",
+    "pg_dump_version": "16.15",
+    "archivos_filestore": 484,
+    "referencias_filestore": 484,
+    "binarios_xml_qr_verificados": 16,
+    "bytes_sql": 21011565,
+    "restauracion_probada": false,
+    "zip_respaldo_incluido": false
+  },
+  "evidencia": "Resumen derivado del JSON de auditoría 14B y la consola 15A aportados por el equipo. No acredita homologación ni aceptación tributaria oficial.",
+  "pruebas_unitarias": {
+    "resultado": "PRUEBAS_UNITARIAS17_OK",
+    "total": 48,
+    "aprobadas": 48,
+    "fallos": 0,
+    "errores": 0,
+    "omitidas": 0,
+    "segundos_json": 0.63,
+    "fuentes_sin_cambios": 6,
+    "fecha_utc": "2026-12-06T12:27:57.712850+00:00",
+    "evidencia": "evidencias/pruebas_unitarias/17_Resultado_Pruebas_Unitarias.json"
+  }
+}
