@@ -4,8 +4,8 @@
 - [Respuestas DEMO](02_Respuestas_DEMO): ocho copias anonimizadas, preservando referencia, código de respuesta y descripción.
 - [PDF de comprobantes](03_PDF_copias_anonimizadas): seis copias de los PDF finales, conservando producto, motivo, fechas, importes y representación impresa; se enmascaran identificaciones y QR.
 - [Capturas del probador](04_Capturas_DEMO) y [capturas Odoo](05_Capturas_Odoo): evidencia por documento.
-- [Capturas de proceso](capturas_revision_publica): 96 copias en resolución original. Las máscaras de privacidad no modifican el procedimiento ni los resultados.
-- [Índice de capturas](CAPTURAS_INDICE.csv): dimensiones y huellas de copias públicas.
+- [Capturas de proceso](capturas_revision_publica): 12 capturas de proceso referenciadas directamente en la guía, conservadas en resolución original. Las demás copias independientes se retiraron de la versión vigente del repositorio; las figuras del informe se conservan sin cambios.
+- [Índice de capturas](CAPTURAS_INDICE.csv): dimensiones y huellas de las doce capturas de proceso seleccionadas.
 - [Pruebas de codificación](pruebas_codificacion): copias de variantes BOM / referencias numéricas y evidencia de pruebas.
 - [XML y PDF preliminares](xml_preliminares): versiones de diagnóstico (los PDF están en pdf_preliminares).
 - [Resultados de consola](consola/Resultados_13_14B_15A.txt): auditoría y operaciones de respaldo (sin datos privados).

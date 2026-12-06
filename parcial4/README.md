@@ -5,17 +5,20 @@
 - [Repositorio y rama de entrega](https://github.com/zadidhc/odoo19-community-arquitectura-parcial3/tree/parcial4)
 - [Alcance de la revisión pública y omisiones](CONTROL_DE_PUBLICACION.md)
 
-## Leer primero
+> **Aviso de uso académico y datos de laboratorio.** Los datos de ejemplo utilizados en las pruebas se emplearon exclusivamente en un entorno de laboratorio educativo; no corresponden a operaciones comerciales reales. Si una denominación, identificación tributaria, nombre de persona, empresa o producto de prueba coincide accidentalmente con datos reales, dicha coincidencia es fortuita y no intencional. Los comprobantes y respuestas DEMO no acreditan una operación fiscal real.
 
-- [Informe completo PDF (54 páginas)](documentacion/Informe_Parcial4_Arquitectura_Plugin_FINAL.pdf)
-- [Informe editable Word](documentacion/Informe_Parcial4_Arquitectura_Plugin_FINAL.docx)
-- [Guía paso a paso: comandos, migración y verificaciones](documentacion/Guia_Paso_a_Paso_Migracion_y_Validacion_Parcial4.md)
-- [Diagrama de arquitectura](documentacion/Diagrama_Arquitectura_Plugin_Odoo19.svg)
-- [Arquitectura y despliegue](ARQUITECTURA_Y_DESPLIEGUE.md)
-- [Casos y limitaciones](CASOS_Y_LIMITACIONES.md)
-- [Resultados por comprobante](RESULTADOS_COMPROBANTES.csv)
-- [Evidencias y copias públicas](evidencias/README.md)
-- [Índice SHA-256](INDICE_SHA256.csv)
+## Leer primero — ruta de revisión recomendada
+
+1. [Arquitectura y despliegue](ARQUITECTURA_Y_DESPLIEGUE.md) y [diagrama de componentes](documentacion/Diagrama_Arquitectura_Plugin_Odoo19.svg).
+2. [Código de adaptación y migración selectiva](scripts/ejecutados) (véase la tabla cronológica).
+3. [Guía paso a paso](documentacion/Guia_Paso_a_Paso_Migracion_y_Validacion_Parcial4.md).
+4. [48 pruebas unitarias: código y resultados](pruebas/README.md).
+5. [Informe completo PDF (54 páginas)](documentacion/Informe_Parcial4_Arquitectura_Plugin_FINAL.pdf) y [Word editable](documentacion/Informe_Parcial4_Arquitectura_Plugin_FINAL.docx).
+6. [Casos y limitaciones](CASOS_Y_LIMITACIONES.md), [resultados por comprobante](RESULTADOS_COMPROBANTES.csv) y [evidencias seleccionadas](evidencias/README.md).
+
+Se mantienen ocho capturas del probador DEMO, seis capturas de Odoo, doce capturas esenciales de la guía y la consola de pruebas unitarias. El informe PDF mantiene todas sus figuras. Se retiraron las copias independientes de capturas de proceso no referenciadas para facilitar la revisión.
+
+[Índice SHA-256 del contenido vigente](INDICE_SHA256.csv).
 
 ## Cronología ejecutada
 
@@ -37,7 +40,6 @@
 | 14B | [14B_Auditoria_Tecnica_Final_Corregida.ps1](scripts/ejecutados/14B_Auditoria_Tecnica_Final_Corregida.ps1) | Auditoría corregida |
 | 15A | [15A_Respaldo_PostgreSQL_y_Filestore.ps1](scripts/ejecutados/15A_Respaldo_PostgreSQL_y_Filestore.ps1) | Respaldo privado verificado, no incluye copia |
 | 12 | [Casos funcionales](CASOS_Y_LIMITACIONES.md) | Operación manual, no hubo script 12 |
-
 | 17 | [17_Pruebas_Unitarias_Parcial4.ps1](scripts/ejecutados/17_Pruebas_Unitarias_Parcial4.ps1) | 48/48 pruebas unitarias aprobadas |
 
 ## Pruebas unitarias

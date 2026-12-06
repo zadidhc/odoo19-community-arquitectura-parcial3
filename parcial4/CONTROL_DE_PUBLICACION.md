@@ -9,5 +9,3 @@
 - Los integrantes se identifican como autores: Zadid Huayllacayan Chagua, Abdias Loreña Castro y Abigail López Ávila.
 
 - El resultado JSON de las 48 pruebas unitarias se reproduce a partir del resultado aportado por el equipo; no contiene datos personales ni certificados. El ejecutor usa fixtures y claves temporales generadas en memoria.
-
-- El resultado JSON de las 48 pruebas unitarias se reproduce a partir del resultado aportado por el equipo; no contiene datos personales ni certificados. El ejecutor usa fixtures y claves temporales generadas en memoria.
